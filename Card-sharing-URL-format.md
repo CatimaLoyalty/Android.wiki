@@ -5,6 +5,11 @@ Share URLs are in the following format:
 https://[hostname]/[path]?[get_parameters]
 ```
 
+An example share URL is as follows:
+```
+https://thelastproject.github.io/Catima/share?store=Grocery%20Store&note=Quite%20necessary&balance=150&cardid=dhd&barcodetype=&headercolor=-9977996
+```
+
 Hostname and path must be any of the following:
 - hostname `thelastproject.github.io` and path `/Catima/share` (main)
 - hostname `brarcher.github.io` and path `/loyalty-card-locker/share` (for compatibility with https://github.com/brarcher/loyalty-card-locker)
