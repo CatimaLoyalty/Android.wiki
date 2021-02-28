@@ -12,7 +12,7 @@ Hostname and path must be any of the following:
 The following GET parameters are supported:
 
 | Key  | Required | Valid values | 
-| ------------- | ------------- |
+| ---- | -------- | ------------ |
 | store | Yes | Any string |
 | note | Yes | Any string |
 | cardid | Yes | Any string |
