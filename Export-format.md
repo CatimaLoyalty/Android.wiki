@@ -1,4 +1,14 @@
-A Catima export is a CSV file in the following format:
+Since version 2.0, a Catima export is a Zip file containing:
+
+1. A single catima.csv file
+2. All image files as .png
+
+Continue reading for more details about both.
+
+Before 2.0, the backup format was just the .csv file, not inside a .zip file. It can still be imported in 2.0+. To import a 2.0+ backup into older Catima versions, one should extract the .csv file and import that instead.
+
+## catima.csv
+The catima.csv file is a CSV file in the following format:
 
 ```
 [version number]
@@ -39,3 +49,11 @@ cardId,groupId
 5,Food
 6,Fashion
 ```
+
+## Image files
+The image files are named using the following pattern:
+```
+card_<id>_<side>.png
+```
+
+With id referring to the id of the loyalty card it belongs to and side being either `front` or `back`.
