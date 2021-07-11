@@ -3,9 +3,12 @@ In the interest of interoperability, this page documents the URLs generated when
 URLs have the following parts:
 ## hostname and path
 
-Hostname and path must be any of the following:
-- hostname `thelastproject.github.io` and path `/Catima/share` (main)
-- hostname `brarcher.github.io` and path `/loyalty-card-locker/share` (for compatibility with https://github.com/brarcher/loyalty-card-locker)
+Hostname and path must be any of the following combinations:
+| Hostname                 | Path                       | Description                                                            |
+| ------------------------ | -------------------------- | ---------------------------------------------------------------------- |
+| catima.app               | /share                     | Default since 2021-07-11                                               |
+| thelastproject.github.io | /Catima/share              | Created when forking away from Loyalty Card Keychain                   |
+| brarcher.github.io       | /loyalty-card-locker/share | For compatibility with https://github.com/brarcher/loyalty-card-locker |
 
 ## parameters
 The following parameters are supported:
@@ -51,3 +54,5 @@ An example share URL is as follows:
 ```
 https://thelastproject.github.io/Catima/share?store=Grocery%20Store&note=Quite%20necessary&balance=150&cardid=dhd&barcodetype=AZTEC&headercolor=-9977996
 ```
+
+These are still imported for backwards compatibility, but no longer generated.
